@@ -1,35 +1,45 @@
 .card {
-  border: 1px solid #ddd;
-  border-radius: 8px;
+  border: 1px solid #d8dee8;
+  border-radius: 10px;
   padding: 16px;
-  background: #fff;
+  background: #fcfdff;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 12px;
 }
 
-.card-id {
-  font-size: 0.75rem;
-  color: #aaa;
+.card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
 .card-name {
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 1rem;
+  color: #23315f;
 }
 
 .card-email {
-  font-size: 0.82rem;
-  color: #3f51b5;
+  font-size: 0.85rem;
+  color: #4a5ca5;
 }
 
 .card-body {
-  font-size: 0.85rem;
-  color: #555;
-  line-height: 1.5;
+  font-size: 0.88rem;
+  color: #4c556d;
+  line-height: 1.6;
 }
 
-.card-post {
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
   font-size: 0.78rem;
-  color: #999;
+  color: #7a8194;
+}
+
+.card-footer .card-id,
+.card-footer .card-post {
+  display: inline-block;
 }

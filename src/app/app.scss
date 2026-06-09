@@ -5,3 +5,30 @@
   font-size: 1.1rem;
   font-weight: 600;
 }
+
+.app-shell {
+  background: #f4f6fb;
+  min-height: calc(100vh - 54px);
+  padding: 20px 12px 32px;
+}
+
+.content-box {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #e0e4ec;
+  border-radius: 10px;
+}
+
+.content-box h1 {
+  margin: 0 0 8px;
+  font-size: 1.3rem;
+  color: #2f3a65;
+}
+
+.content-box p {
+  margin: 0 0 18px;
+  color: #5b6584;
+  font-size: 0.95rem;
+}
